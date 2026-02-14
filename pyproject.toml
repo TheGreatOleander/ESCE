@@ -1,0 +1,13 @@
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "esce"
+version = "1.0.0"
+description = "Extensible Streaming Cipher Engine"
+requires-python = ">=3.8"
+
+[tool.setuptools.packages.find]
+where = ["python"]
